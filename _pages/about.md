@@ -35,6 +35,7 @@ redirect_from:
 
 最新新闻
 ======
+- **2026.12：与张均涵老师合作的《数智时代全球气候治理中的“双碳”话语建构及传播路径研究》项目获四川省哲学社会科学规划“青年培育计划”专项资助。**
 - **2026.12: 被CCF-C类会议IEEE BigData2026会议邀请担任分会主席。**
 - **2026.12: 指导硕士生李响等发表论文《Discriminative Label-guided Multi-label Feature Selection via Positive-NegativeLabel Learning》（Neurcomputing，财大A类）。**
 - **2026.10: 指导本科生彭诚等发表论文《SEHFS: Structural Entropy-Guided High-Order Correlation Learning for Multi-View Multi-Label Feature Selection》（IEEE Transactions on Image Processing (TIP), CCF-A类期刊，财大A类）。**
